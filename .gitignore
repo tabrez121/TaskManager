@@ -1,0 +1,31 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environments
+venv/
+.env
+.env.local
+
+# ---- FastAPI / Logs ----
+*.log
+*.pid
+
+# ---- Node / React ----
+node_modules/
+build/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React environment files
+frontend/.env
+frontend/.env.local
+
+# ---- VS Code ----
+.vscode/
